@@ -3,7 +3,7 @@
 
 package:
   name: r-superexacttest
-  version: {{ version|replace('-', '_') }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fc8114e55b1e3ef14642d873cb7c9e6a08d3f559f6ee25e6837f378e07796b3d
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
